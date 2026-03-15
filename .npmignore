@@ -1,0 +1,12 @@
+src/
+tests/
+tsconfig.json
+tsup.config.ts
+eslint.config.js
+.prettierrc
+.prettierignore
+.editorconfig
+.github/
+coverage/
+*.test.ts
+vitest.config.ts
